@@ -2,6 +2,10 @@
   "name": "pirca",
   "displayName": "Pirca Studio (BIM 5D)",
   "version": "2.0.0",
+  "author": {
+    "name": "Pirca Studio",
+    "url": "https://github.com/vigmarcarlo/pirca-plugin"
+  },
   "logo": "assets/logo.svg",
   "repository": "https://github.com/vigmarcarlo/pirca-plugin",
   "description": "Arquitectura programática BIM 5D (normativa Bolivia/LatAm), visor 2D/3D en vivo, auditoría USPA/CUO y presupuestos APU para los 9 departamentos de Bolivia.",
