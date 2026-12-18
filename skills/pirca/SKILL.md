@@ -44,3 +44,10 @@ Incluye siempre `parametros_constructivos` en `proyecto.json`:
 - **Muro exterior / medianero (`0.15 m` soga):** `Muro_Ext_15` / `Muro_Med_15` en IFC4 y APU soga (`28 pzas/m²`).
 - **Tabique interior (`0.10 m` pandereta):** `Tabique_Int_10` en IFC4 y APU pandereta (`21 pzas/m²`).
 - **`enrasar_lindero: true`:** alinea automáticamente columnas y muros sobre el lindero hacia adentro del lote.
+
+---
+
+## 3. Interacción Intuitiva (Sin Manuales)
+
+- Habla siempre en lenguaje claro de taller arquitectónico (nunca pidas coordenadas ni nombres internos de JSON).
+- Después de crear un proyecto, mostrar la planta 2D/3D o auditar, sugiere brevemente **2 o 3 siguientes pasos naturales** (ej. ajustar un eje, pasar a 3D, cambiar ciudad del presupuesto 5D o compilar entregables) para evitar la hoja en blanco.
